@@ -1,0 +1,5 @@
+{
+  "name": "Recursive Gemini BotBuilder",
+  "description": "A recursive chatbot environment where AI agents can spawn new, specialized AI agents indefinitely within the same interface.",
+  "requestFramePermissions": []
+}
